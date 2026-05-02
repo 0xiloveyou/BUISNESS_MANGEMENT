@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About me</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <section class="banner" id="sec">
+        <header>
+<a href="" class="logo">
+    logo
+</a>
+<div id="toggle" onclick="toggle()">
+
+</div>
+        </header>
+
+        <div class="content">
+            <h2>
+                hello world,<br> i'm <span>Backbencher</span>
+            </h2>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Natus molestias amet delectus? Aliquam aut laborum quisquam error pariatur soluta quibusdam provident quam, asperiores hic omnis animi cupiditate eveniet libero repellendus, ex atque?</p>
+            <a href="#">Know more</a>
+
+        </div>
+
+        <ul class="sci">
+            <li><a href="#"><img src="facebook.png" alt=""></a></li>
+            <li><a href="#"><img src="twitter.png" alt=""></a></li>
+            <li><a href="#"><img src="linkedin.png" alt=""></a></li>
+        </ul>
+    </section>
+    <div id="navigation">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+    </div>
+    <script type="text/javascript">
+        function toggle(){
+            var sec = document.getElementById('sec');
+            var nav = document.getElementById('navigation');
+            sec.classList.toggle('active');
+            nav.classList.toggle('active');
+
+        }
+    </script>
+</body>
+</html>

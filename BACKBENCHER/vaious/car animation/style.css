@@ -1,0 +1,29 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.bg{
+    position: relative;
+    background: #00fdff url(images/33249-NZCLGV.jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: 0 0;
+    background-repeat: repeat-x;
+    animation: animate 15s linear infinite;
+}
+@keyframes animate {
+    from{
+        background-position: 0 0;
+    }
+    to{
+        background-position: 100% 0;
+    }
+}
+.car{
+    position: absolute;
+
+    bottom: 0;
+    padding-bottom: 0;
+    padding-top: 300px;
+    width: 25%;
+}

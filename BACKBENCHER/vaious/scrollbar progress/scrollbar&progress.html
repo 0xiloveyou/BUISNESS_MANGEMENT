@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>scrollbar & progress</title>
+    <link rel="stylesheet" href="scrollbar&progress.css">
+</head>
+<body>
+    <div id="preogressbar"></div>
+    <div id="scrollpath"></div>
+    <div id="percent"></div>
+    <section>
+        <h2>Creative Scroll Progress Bar</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, harum atque non molestias porro eaque in recusandae officia incidunt dolor omnis earum, id placeat illo! Similique voluptatem, ad voluptas earum officiis, excepturi aperiam dolorum quisquam alias facere quam mollitia inventore velit corporis placeat modi suscipit! Corrupti quasi velit a. Impedit a laboriosam exercitationem! Excepturi saepe nesciunt, quos nihil nobis ratione ducimus, nulla sequi quibusdam maiores totam possimus obcaecati odit rerum cumque hic, debitis nemo. Possimus at earum debitis, repellendus voluptatem atque maxime excepturi accusamus recusandae doloribus. Modi impedit reprehenderit cumque quis consequuntur aspernatur nulla deleniti illum. Magni, labore! Consectetur dolores accusantium suscipit nobis veritatis dolorum? Hic repellendus cupiditate reiciendis, aspernatur fugiat provident! Saepe ipsum voluptates eos molestias fugit. Consectetur amet dignissimos vero hic facere suscipit vitae, beatae doloremque accusamus! Quidem, qui. Non mollitia nobis ratione inventore qui iusto laudantium accusamus expedita tenetur blanditiis velit nemo beatae temporibus distinctio nihil, totam incidunt debitis quae sunt assumenda cumque asperiores quibusdam aliquid saepe. Quasi repellat odit, numquam in ullam ipsa unde, harum consectetur a maxime adipisci magni blanditiis autem at sed fugit eveniet repudiandae aliquam, aliquid minima asperiores veritatis deserunt deleniti. Nulla quidem, accusantium sint tenetur esse distinctio temporibus porro ducimus, odio itaque molestiae repellat cupiditate eius! Beatae sunt, architecto minima eos provident impedit nisi, quidem delectus eius officiis ipsum ab autem temporibus! Perspiciatis nulla ducimus magnam optio similique deserunt ratione placeat error quia? Officia quibusdam at molestias aut delectus ut vel, quis perspiciatis eligendi eos, repellat deserunt impedit minima quisquam atque expedita blanditiis, obcaecati eius veniam inventore rerum? Cumque adipisci consectetur minima pariatur repellat in fugiat veniam optio assumenda, sequi nisi delectus totam ex necessitatibus incidunt repudiandae facilis eum quod amet ab eveniet beatae ullam ipsa porro! Magni ut molestiae libero, cum culpa architecto corrupti, nemo quae facilis ducimus hic suscipit reprehenderit, autem mollitia totam ab rem possimus voluptas excepturi inventore placeat quis. Accusamus quos quo nobis explicabo expedita obcaecati corporis minus similique. Excepturi dolore natus laboriosam? Id deserunt cupiditate consequuntur soluta corporis aut ullam odio debitis incidunt aliquid voluptatem asperiores molestias, possimus assumenda voluptatum nulla non quia ea maiores iusto facere esse maxime dolorem quis. Illum explicabo, ex nam sapiente alias nemo saepe nostrum et est aut magni quaerat reprehenderit ab ipsum modi repellat voluptate cum repellendus nulla minus adipisci doloremque ipsam doloribus? Nostrum deleniti quaerat pariatur, suscipit vitae minus amet doloremque rerum adipisci tempore impedit iure. Ullam error distinctio accusantium!</p>
+    </section>
+    <script type="text/javascript">
+       var preogressbar = document.getElementById("preogressbar");
+       var percent = document.getElementById("percent");
+
+            var totalHeight = document.body.scrollHeight - window.innerHeight;
+            window.onscroll = function(){
+            var progress = (window.pageYOffset / totalHeight) * 100;
+                preogressbar.style.height = progress + "%";
+                percent.innerHTML = "Page Scrolled" + Math.round(progress) + "%";
+            }
+    </script> 
+ 
+</body>
+</html>

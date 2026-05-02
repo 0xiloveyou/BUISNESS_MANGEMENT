@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="texteffect.css">
+</head>
+<body>
+    <section>
+        <p class="text">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor doloremque corporis culpa facere quisquam sit cupiditate non error adipisci fugit reprehenderit eveniet, obcaecati, similique odit, quasi molestiae officiis quam dolore! Illum sint libero aperiam possimus fuga optio, distinctio minima iste, architecto dolor aliquam, perspiciatis error iusto sequi perferendis similique rerum dolore iure totam delectus? Incidunt consequuntur obcaecati similique voluptatem? Voluptatibus tempore impedit, est nam accusamus totam praesentium ad repellat ut.
+        </p>
+    </section>
+    <script src="anime.min.js"></script>
+    
+    <script>
+        // Now, Spilt text into letters.
+        const text = document.querySelector('.text');
+        text.innerHTML = text.textContent.replace(/\S/g, "<span>$&<span>");
+            
+
+        const animation = anime.timeline({
+            targets : '.text span',
+            easing : 'easeInOutExpo',
+            loop : true,
+        });    
+        animation
+        .add({
+            rotate : function(){
+                return anime.random(-360,360)
+            },
+            translateX : function(){
+                return anime.random(-500,500)
+            },
+            translateY : function(){
+                return anime.random(-500,500)
+            },
+            duration : 5000,
+            delay : anime.stagger(20),
+        })
+
+        .add({
+            rotate : 0,
+            translateX : 0,
+            translateY : 0,
+            duration : 5000,
+            delay : anime.stagger(20),
+        })
+    </script>
+</body>
+</html>
